@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I’m Rayyan</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=21&amp;pause=1250&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=470&amp;height=44&amp;lines=Small+language+models;Tool+calling+%26+memory;Prompt+injection+defense" alt="Small language models, tool calling and memory, and prompt injection defense" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&pause=1250&color=2F81F7&center=true&vCenter=true&width=640&height=44&lines=large+language+models;Tool+calling+%26+memory;Prompt+injection+defense;Small+models+%26+distillation;FinTech+%26+global+payments;Agent+payment+security;CS+%2B+Quantitative+Economics+%40+Dickinson;Hackathon+builder" alt="large language models, tool calling and memory, prompt injection defense, small models and distillation, FinTech and global payments, agent payment security, CS and Quantitative Economics at Dickinson, hackathon builder" />
 </p>
 
 I’m a **Computer Science and Quantitative Economics** student at **Dickinson College** (’29). At the [Deep Network Understanding Lab](https://dnulab.org/), I study how language models use tools and what happens when those tools encounter untrusted text. I also tutor Python and quantitative reasoning at Dickinson.
